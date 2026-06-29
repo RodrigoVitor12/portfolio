@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Pessoal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- menu navegação -->
+    <header>
+        <p>Rodrigo Vitor</p>
+        <nav>
+            <ul>
+                <li><a href="#sobre-mim">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- sobre mim -->
+    <main class="sobre-mim" id="sobre-mim">
+        <h1>Sobre Mim</h1>
+        <div class="sobre-mim-conteudo">
+            <img src="./image/profile-rodrigo.jpg" alt="foto pessoal" width="230px">
+            <div>
+                <p>Olá! 👋 Meu nome é Rodrigo Vitor e sou estudante de Análise e Desenvolvimento de Sistemas pela
+                    UNINTER. Tenho grande interesse por tecnologia e desenvolvimento web, áreas nas quais busco evoluir
+                    constantemente por meio de estudos e projetos práticos.</p>
+
+                <p>Atualmente, desenvolvo aplicações utilizando PHP, Laravel e MySQL, sempre procurando criar soluções
+                    organizadas, funcionais e de qualidade.</p>
+
+                <p>Além da tecnologia, gosto de aprender coisas novas, acompanhar as tendências da área e dedicar meu
+                    tempo ao aperfeiçoamento das minhas habilidades. Sou uma pessoa dedicada, curiosa e comprometida com
+                    meus objetivos, sempre em busca de novos desafios e oportunidades de crescimento pessoal e
+                    profissional.</p>
+            </div>
+        </div>
+     
+
+    </main>
+
+    <!-- formacao -->
+     <section class="formacao" id="formacao">
+        <h2>Formacao</h2>
+        <div>
+            <p class="formacao-faculdade">Uninter - Centro Universitário Internacional</p>
+            <p class="formacao-curso">Análise e Desenvolvimento de Sistemas</p>
+            <p>Início: Junho de 2025</p>
+            <p>Cursando graduação em Análise e Desenvolvimento de Sistemas, focando em desenvolvimento de software, arquitetura de sistemas, e as mais modernas tecnologias do mercado.</p>
+        </div>
+     </section>
+
+     <!-- portfolio -->
+      <section class="portfolio" id="portfolio">
+        <h2>Projetos</h2>
+        <div class="portfolio-projeto">
+            <div>
+                <p class="portfolio-projeto-titulo">Buscador Social</p>
+                <p class="portfolio-projeto-descricao">Plataforma para hoteis/pousadas procurarem excursões</p>
+                <div class="portfolio-projeto-tecnologia">
+                    <span>PHP, LARAVEL, MYSQL E TAILWIND CSS</span>
+                </div>
+                <p>WebSite: <a href="https://buscadorsocial.com.br/" target="_blank">Clique Aqui</a></p>
+            </div>
+            <div>
+                <p class="portfolio-projeto-titulo">Mao Na Vaga</p>
+                <p class="portfolio-projeto-descricao">Plataforma de emprego</p>
+                <div class="portfolio-projeto-tecnologia">
+                    <span>PHP, LARAVEL, MYSQL E TAILWIND CSS</span>
+                </div>
+                <p>Github: <a target="_blank" href="https://github.com/RodrigoVitor12/maonavaga">Clique Aqui</a></p>
+            </div>
+        </div>
+      </section>
+
+      <!-- contato -->
+       <section class="contato" id="contato">
+            <h2>Contato</h2>
+            <form>
+                <label for="nome">Nome</label>
+                <input type="text" name="nome" id="nome">
+
+                <label for="email"> E-mail</label>
+                <input type="email" name="email" id="email">
+
+                <label for="texto">Escreva sua mensagem</label>
+                <textarea name="texto" id="descricao" cols="30" rows="10"></textarea>
+
+                <button onclick="enviarMensagem(event)">Enviar</button>
+            </form>
+            <div class="error">
+                <p class="error-text">Por favor preencha todas as informações</p>
+            </div>
+       </section>
+
+       <footer>
+            <p>Desenvolvedor Rodrigo Vitor</p>
+       </footer>
+
+       <script src="./js/script.js"></script>
+</body>
+
+</html>

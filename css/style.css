@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/* header */
+header {
+    background-color: #0F1729;
+    padding: 20px;
+    position: fixed;
+    width: 100vw;
+}
+
+header p {
+    font-size:20px;
+    color: #fff
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 26px;
+    font-size: 20px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #fff;
+}
+
+header nav ul li a:hover {
+    color:#ccc;
+    text-decoration: underline;
+}
+
+header {
+    display:flex;
+    justify-content: space-around;
+}
+
+/* sobre mim */
+.sobre-mim h1 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    padding-top: 30px;
+    margin-bottom: 16px;
+    color: #fff;
+}
+.sobre-mim {
+    height: 80vh;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #172133;
+}
+.sobre-mim {
+    width: 100vw;
+}
+.sobre-mim-conteudo {
+    display:flex;
+    width: 100%;
+    justify-content: center;
+    gap:26px
+}
+.sobre-mim-conteudo div {
+    width: 60%;
+}
+.sobre-mim-conteudo div p {
+    font-size: 20px;
+    line-height: 26px;
+    margin-bottom: 16px;
+    color:#fff;
+}
+
+.formacao {
+    display: flex;
+    padding: 70px 0;
+    flex-direction: column;
+    align-items: center;
+    background-color: #0F1729;
+}
+
+.formacao h2 {
+    padding: 15px;
+    font-size: 30px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.formacao div {
+    width: 50vw;
+    padding: 20px;
+    border-radius: 20px;
+    background-color: #1D283A;
+}
+
+.formacao div p {
+    color:#fff;
+    font-size:20px;
+    line-height: 26px;
+    margin-bottom: 10px;
+}
+.formacao-curso {
+    font-weight: bold;
+}
+.formacao-faculdade {
+    font-weight: bold;
+    color: #3C83F6 !important;
+}
+/* portfolio */
+
+.portfolio {
+    display: flex;
+    padding: 70px 0;
+    flex-direction: column;
+    align-items: center;
+    background-color: #172133;
+}
+.portfolio a {
+    color: #877c7c;
+}
+.portfolio a:hover {
+    color: #ccc;
+}
+
+.portfolio h2 {
+    padding: 15px;
+    font-size: 30px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.portfolio-projeto {
+    display:flex;
+    gap:46px
+}
+.portfolio-projeto div {
+    padding: 20px;
+    border-radius: 20px;
+    background-color: #1D283A;
+}
+.portfolio-projeto div p, .portfolio-projeto div span {
+    color: #fff;
+}
+.portfolio-projeto div p {
+    font-size: 22px
+}
+
+/* contato */
+.contato {
+    background-color: #0F1729;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+.contato h2 {
+    padding: 15px;
+    font-size: 30px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.contato form {
+    display: flex;
+    flex-direction: column;
+}
+.contato form label {
+    font-size: 20px
+}
+.contato form input {
+    margin-bottom: 10px;
+    width: 400px;
+    height: 30px;
+    padding: 4px;
+}
+.contato form textarea {
+    margin-bottom: 10px;
+}
+.contato form button {
+    padding: 10px 0;
+    font-size:14px;
+    font-weight: bold;
+    background-color: #1D283A;
+    color:#fff;
+    cursor: pointer;
+
+}
+.contato form button:hover {
+    background-color: #0F1729;
+}
+/* footer */
+footer {
+    padding: 20px;
+    background-color: #0F1729;
+}
+footer p {
+    text-align: center;
+    color: #fff;
+}
+
+.error {
+    background-color: red;
+    padding: 10px;
+    margin: 10px 0;
+    visibility: hidden;
+}
